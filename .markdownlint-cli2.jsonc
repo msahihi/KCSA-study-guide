@@ -1,0 +1,57 @@
+// markdownlint-cli2 configuration for KCSA Study Guide
+// https://github.com/DavidAnson/markdownlint-cli2
+{
+  "config": {
+    // MD013 - Line length: disabled to allow long lines in study content
+    "MD013": false,
+
+    // MD033 - Inline HTML: disabled because <details>/<summary> tags are used
+    "MD033": false,
+
+    // MD034 - Bare URLs: disabled to allow raw URLs in examples
+    "MD034": false,
+
+    // MD040 - Fenced code language: disabled for plain text code blocks
+    "MD040": false,
+
+    // MD041 - First line heading: disabled for flexible document structure
+    "MD041": false,
+
+    // MD036 - No emphasis as heading: disabled for bold summary lines
+    "MD036": false,
+
+    // MD051 - Link fragments: disabled for details/summary section anchors
+    "MD051": false,
+
+    // MD060 - Table column style: disabled for compact tables
+    "MD060": false,
+
+    // MD024 - Multiple headings with same content: allow among siblings only
+    "MD024": {
+      "siblings_only": true
+    },
+
+    // MD046 - Code block style: enforce fenced style
+    "MD046": {
+      "style": "fenced"
+    },
+
+    // MD049 - Emphasis style: use asterisks
+    "MD049": {
+      "style": "asterisk"
+    },
+
+    // MD050 - Strong style: use asterisks
+    "MD050": {
+      "style": "asterisk"
+    }
+  },
+
+  "globs": [
+    "**/*.md"
+  ],
+
+  "ignores": [
+    "node_modules/**"
+  ]
+}

@@ -1,0 +1,29 @@
+# Lychee link checker configuration
+# https://lychee.cli.rs/usage/config/
+
+# Enable caching to speed up repeated runs
+cache = true
+max_cache_age = "1d"
+
+# Accept common success and redirect status codes, plus rate-limiting responses
+accept = [200, 201, 202, 203, 204, 205, 206, 207, 208, 226, 307, 308, 403, 429]
+
+# Exclude patterns that should not be checked
+exclude = [
+  "^https?://localhost",
+  "^https?://127\\.0\\.0\\.1",
+  "^file://",
+  "\\.git$",
+  "^mailto:",
+]
+
+# Retry configuration
+max_retries = 3
+retry_wait_time = 2
+timeout = 20
+
+# Do not fail on missing fragments (anchors) -- many external sites strip them
+include_fragments = false
+
+# Number of concurrent requests
+max_concurrency = 16

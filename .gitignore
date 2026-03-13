@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Lychee link checker cache
+.lycheecache/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
